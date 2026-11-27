@@ -1,0 +1,8 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "com.shams.muhasaba",
+    "sha256_cert_fingerprints": ["B2:7C:67:91:9C:9B:89:E0:0A:9D:13:64:49:F6:2C:AA:CE:F0:13:5F:36:5D:8F:07:4F:FB:03:4F:B4:EF:5B:D7"]
+  }
+}]
